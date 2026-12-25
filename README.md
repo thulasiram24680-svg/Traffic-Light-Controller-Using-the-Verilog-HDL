@@ -12,6 +12,7 @@ Testbench-based functional verification.
 Waveform analysis using EPWave.
 
 STATE TRANSITIONS
+
 Current State         Next State
 RED                    GREEN
 
