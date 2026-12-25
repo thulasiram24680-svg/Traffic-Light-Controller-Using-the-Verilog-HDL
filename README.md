@@ -13,12 +13,12 @@ Waveform analysis using EPWave.
 
 STATE TRANSITIONS
 
-Current State         Next State
-RED                    GREEN
+Current State ---->        Next State
+RED ---->                   GREEN
 
-GREEN                  YELLOW
+GREEN    ---->              YELLOW
 
-YELLOW                  RED
+YELLOW        ---->          RED
 
 
 TOOLS USED
