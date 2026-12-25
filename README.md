@@ -14,6 +14,7 @@ Waveform analysis using EPWave.
 STATE TRANSITIONS
 
 Current State ---->        Next State
+
 RED ---->                   GREEN
 
 GREEN    ---->              YELLOW
